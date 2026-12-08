@@ -21,7 +21,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
-@AutoConfigureTestDatabase
+@AutoConfigureTestDatabase(replace = AutoConfigureTestDatabase.Replace.NONE)
 public class AnimeControllerIT {
 
     @Autowired
@@ -50,6 +50,6 @@ public class AnimeControllerIT {
                 .isNotEmpty()
                 .hasSize(1);
 
-        Assertions.assertThat(animePage.toList().get(0).getName()).isEqualTo(expectedName);
+        Assertions.assertThat(animePage.toList().getFirst().getName()).isEqualTo(expectedName);
     }
 }

@@ -25,7 +25,7 @@ public class PageableResponse<T> extends PageImpl<T> {
         @JsonProperty("size") int size,
         @JsonProperty("totalElements") int totalElements,
         @JsonProperty("last") boolean last,
-        @JsonProperty("first") boolean first,
+        @JsonProperty("first") boolean first, 
         @JsonProperty("totalPages") int totalPages,
         @JsonProperty("numberOfElements") int numberOfElements,
         @JsonProperty("pageable") JsonNode pageable,
