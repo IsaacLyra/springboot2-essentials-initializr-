@@ -1,4 +1,4 @@
-package academy.devisaac.springboot2.config;
+/*package academy.devisaac.springboot2.config;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;
@@ -18,4 +18,4 @@ public class CsrfCookieFilter extends OncePerRequestFilter {
     }
 
 
-}
+}*/
